@@ -1,7 +1,7 @@
 /**
  * Bir Excel dosyasını canlı veritabanıyla karşılaştırır. HİÇBİR ŞEY YAZMAZ.
  *
- *   npm run excel:fark -- "C:/Users/furka/Documents/Iliski_Haritasi_Ferrazzi_v7.xlsx"
+ *   npm run excel:fark -- "yol/rehber.xlsx"
  *
  * Amaç: Excel'de elle yapılan güncellemeleri uygulamaya taşımadan ÖNCE
  * tam olarak neyin değişeceğini görmek. Kör senkron veri kaybettirir.
