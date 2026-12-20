@@ -46,3 +46,4 @@ __pycache__/
 erisim-rapor/
 erisim/denetim/node_modules/
 erisim/oturum*.json
+!.env.local.example

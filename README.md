@@ -1,46 +1,52 @@
-# İlişki Haritası
+# İlişki Haritası (Relationship Map)
 
-<img src=".github/kapak.png" alt="İlişki Haritası: Ferrazzi yöntemiyle kişisel ilişki takibi; örnek veride kurgusal kişiler, öncelik sırasına göre 14, 30 ve 60 günde bir temas." width="100%">
+<p align="center">
+  <img src=".github/kapak.png" alt="Today&#39;s contact list with fictional people, due every 14, 30 and 60 days" width="100%">
+</p>
 
-Keith Ferrazzi'nin *Never Eat Alone* kitabındaki "çınlama" yöntemini (tanıdıklarınla belirli aralıklarla temas kurma) Excel tablosundan web uygulamasına taşıyan kişisel ilişki takip sistemi.
+<p align="center"><b>Know who to call today. A personal contact tracker built on the pinging idea from Never Eat Alone.</b></p>
 
-*A personal relationship tracker (single-user CRM) built on Ferrazzi's "pinging" method. Turkish UI.*
+<p align="center">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-PolyForm%20Noncommercial-0b2545" alt="license: PolyForm Noncommercial"></a>
+  <a href="package.json"><img src="https://img.shields.io/badge/Next.js-15-000000" alt="Next.js: 15"></a>
+  <a href="data/seed.json"><img src="https://img.shields.io/badge/people-fictional-2e7d32" alt="people: fictional"></a>
+</p>
 
-## Ne yapıyor
+<p align="center">
+  <a href="#what-it-does">What it does</a> · <a href="#run-it">Run it</a> · <a href="#privacy">Privacy</a> · <a href="README.tr.md">Türkçe</a>
+</p>
 
-- Her kişiye bir halka (iç, orta, dış) ve temas sıklığı verirsin. Uygulama bugün kimi araman gerektiğini kendisi hesaplar.
-- Temas kaydı üç dokunuşta biter, telefonda tek elle kullanılır.
-- **Ağ haritası:** kişileri ortak iş yeri, okul, sektör ve şehir üzerinden bağlayan etkileşimli grafik.
-- **Tanışmak istediklerim:** hedef kişileri takip eder, tanışınca tek tuşla kişilere taşır.
-- LinkedIn `Connections.csv` ve profil PDF'inden kişi aktarımı.
-- Excel, CSV ve JSON dışa aktarım; günlük yedek ve yedek doğrulama betikleri.
-- Kişi bilgisi değişince eski hali silinmez, değişiklik geçmişi tutulur.
 
-## Yığın
+Keith Ferrazzi suggests staying in touch with people at regular intervals. I kept that list in a spreadsheet until it stopped working, so I turned it into an app for one person.
 
-Next.js 15 (App Router) · React 19 · TypeScript · Supabase (Postgres) · Vercel
+## What it does
 
-Erişim tek kullanıcılıdır: tahmin edilemez gizli bir yol (`APP_SLUG`) ve parola. Oturum çerezi imzalı ve `httpOnly`.
+- You give each person a circle and a rhythm: 14, 30 or 60 days. The app works out who is due today.
+- Logging a call or a message takes three taps on a phone.
+- A network map links people through shared workplaces, schools, sectors and cities.
+- It imports LinkedIn's `Connections.csv` and profile PDFs, and exports to Excel, CSV and JSON.
+- Edits keep their history, so old details are not lost.
 
-## Kurulum
+## Run it
+
+You need Node and a free [Supabase](https://supabase.com) project.
 
 ```bash
+git clone https://github.com/FlyerFukas/iliski-haritasi-acik.git
+cd iliski-haritasi-acik
 npm install
-cp .env.local.example .env.local   # değerleri doldur
-# supabase/migrations/ altındaki SQL dosyalarını sırayla çalıştır
-npm run seed                       # data/seed.json içindeki örnek kişileri yükler
-npm run dev
+cp .env.local.example .env.local   # fill in the values
+# run the SQL files in supabase/migrations/ in order
+npm run seed                       # loads the fictional people
+npm run dev                        # http://localhost:3000/<APP_SLUG>
 ```
 
-Uygulama `http://localhost:3000/<APP_SLUG>` adresinde açılır. Kök adres bilerek 404 döner.
+The root address returns 404 on purpose. The interface is in Turkish.
 
-Ayrıntılı kurulum `BASLA.md`, yayına alma `YAYINLA.md`, tasarım şartnamesi `SPEC.md` içinde.
+## Privacy
 
-## Notlar
+It is made for a single user, behind a secret path and a password. The people in `data/seed.json` are invented, and no real contact is in this repo. The "learned link" suggestions on the map come from a separate closed engine, so that panel stays empty here. The rest works without it.
 
-- `data/seed.json` tamamen kurgusal kişilerden oluşur. Gerçek kullanımın verisi bu depoda yoktur.
-- Ağ sayfasındaki "öğrenilmiş bağ" önerileri ayrı, kapalı kaynak bir öğrenme motorundan gelir. Motor bu depoda yer almaz; o bölüm boş görünür, uygulamanın geri kalanı çalışır.
+## Licence
 
-## Lisans
-
-[PolyForm Noncommercial 1.0.0](LICENSE). Kişisel ve ticari olmayan kullanım serbest.
+Source-available. Free for noncommercial use under [PolyForm Noncommercial 1.0.0](LICENSE).
