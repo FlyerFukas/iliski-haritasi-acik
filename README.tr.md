@@ -2,7 +2,7 @@
 
 [English](README.md)
 
-<img src=".github/kapak.png" alt="İlişki Haritası: Ferrazzi yöntemiyle kişisel ilişki takibi; örnek veride kurgusal kişiler, öncelik sırasına göre 14, 30 ve 60 günde bir temas." width="100%">
+<img src=".github/kapak.gif" alt="Üç kurgusal kişi için altmış günlük hatırlatma: 14, 30 ve 60 günde bir" width="100%">
 
 Keith Ferrazzi'nin *Never Eat Alone* kitabındaki "çınlama" yöntemini (tanıdıklarınla belirli aralıklarla temas kurma) Excel tablosundan web uygulamasına taşıyan kişisel ilişki takip sistemi.
 

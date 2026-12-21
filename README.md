@@ -1,7 +1,7 @@
 # İlişki Haritası (Relationship Map)
 
 <p align="center">
-  <img src=".github/kapak.png" alt="Today&#39;s contact list with fictional people, due every 14, 30 and 60 days" width="100%">
+  <img src=".github/kapak.gif" alt="Sixty days of reminders for three fictional people, due every 14, 30 and 60 days" width="100%">
 </p>
 
 <p align="center"><b>Know who to call today. A personal contact tracker built on the pinging idea from Never Eat Alone.</b></p>
