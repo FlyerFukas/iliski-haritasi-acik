@@ -1,4 +1,4 @@
-# İlişki Haritası (Relationship Map)
+# Relationship Map
 
 <p align="center">
   <img src=".github/kapak.gif" alt="Sixty days of reminders for three fictional people, due every 14, 30 and 60 days" width="100%">
@@ -32,8 +32,8 @@ Keith Ferrazzi suggests staying in touch with people at regular intervals. I kep
 You need Node and a free [Supabase](https://supabase.com) project.
 
 ```bash
-git clone https://github.com/FlyerFukas/iliski-haritasi-acik.git
-cd iliski-haritasi-acik
+git clone https://github.com/FlyerFukas/relationship-map.git
+cd relationship-map
 npm install
 cp .env.local.example .env.local   # fill in the values
 # run the SQL files in supabase/migrations/ in order
